@@ -1,6 +1,5 @@
 'use client';
 
-import ServiceCard from '../components/ServiceCard';
 import Button from '../components/Button';
 
 export default function ServicesPage() {

@@ -12,7 +12,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">YANAR HUKUK</h3>
             <p className="text-sm text-gray-300">
-              Bolu'da hukuki danışmanlık ve temsil hizmetleri sunan profesyonel hukuk bürosu.
+              Bolu&apos;da hukuki danışmanlık ve temsil hizmetleri sunan profesyonel hukuk bürosu.
             </p>
           </div>
           <div>

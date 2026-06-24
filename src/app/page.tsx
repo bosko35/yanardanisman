@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Image from 'next/image';
 import Button from './components/Button';
 import ServiceCard from './components/ServiceCard';
@@ -40,7 +39,7 @@ export default function Home() {
             Yanar Hukuk Bürosu - Güvenilir Hukuki Danışmanınız
           </h1>
           <p className="text-lg md:text-xl max-w-3xl mb-8">
-            Bolu'da hukuki ihtiyaçlarınız için profesyonel ve güvenilir çözümler sunuyoruz. 
+            Bolu&apos;da hukuki ihtiyaçlarınız için profesyonel ve güvenilir çözümler sunuyoruz. 
             Deneyimli avukatlarımızla haklarınızı en iyi şekilde savunuyoruz.
           </p>
           <Button href="/iletisim" className="text-lg py-3 px-8">

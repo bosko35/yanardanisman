@@ -77,7 +77,7 @@ export default function AboutPage() {
               Hakkımızda
             </h1>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Bolu'da hukuki danışmanlık ve temsil hizmetleri sunan deneyimli avukatlarımızla
+              Bolu&apos;da hukuki danışmanlık ve temsil hizmetleri sunan deneyimli avukatlarımızla
               hukuki sorunlarınızda yanınızdayız.
             </p>
           </div>
@@ -87,7 +87,7 @@ export default function AboutPage() {
               <div className="p-6 md:p-8">
                 <h2 className="text-2xl font-bold text-[#1f2a44] mb-4">Yanar Hukuk Bürosu</h2>
                 <p className="text-gray-700 mb-4">
-                  2010 yılında Bolu'da kurulan Yanar Hukuk Bürosu, kuruluşundan bu yana hukuki sorunlara 
+                  2010 yılında Bolu&apos;da kurulan Yanar Hukuk Bürosu, kuruluşundan bu yana hukuki sorunlara 
                   profesyonel çözümler sunmaktadır. Kurucumuz Av. Mehmet Yanar liderliğinde, 
                   deneyimli avukatlarımızla Bolu ve çevresinde birçok kişi ve kuruma hizmet vermenin 
                   gururunu yaşıyoruz.

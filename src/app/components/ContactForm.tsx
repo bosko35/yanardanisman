@@ -43,7 +43,7 @@ const ContactForm = () => {
         subject: '',
         message: ''
       });
-    } catch (error) {
+    } catch {
       setSubmitStatus({
         success: false,
         message: 'Mesajınız gönderilirken bir hata oluştu. Lütfen daha sonra tekrar deneyiniz.'
